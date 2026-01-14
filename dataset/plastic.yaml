@@ -8,4 +8,4 @@ nc: 1
 
 # Class names (must match the class IDs in your .txt files)
 names:
-  2: plastic_wrap
+  0: plastic_wrap
